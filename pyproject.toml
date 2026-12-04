@@ -1,0 +1,7 @@
+[project]
+name = "manufacturing-lot-trace-workbench"
+description = "Food manufacturing lot trace and inventory provenance"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
